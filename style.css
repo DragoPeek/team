@@ -95,12 +95,8 @@ body{
     border-right: 1px solid #e8e8e8;
     padding-right: 30px;
 }
-.sec1-item:last-of-type{
-    border-right: none;
-}
 .sec1-item p{
     color: #555555;
-
 }
 .sec1-btn{
     background-color: #24AB70;
@@ -114,4 +110,76 @@ body{
     justify-content: center;
     cursor: pointer;
     gap: 10px;
+}
+
+/*------------------------sec2---------------*/
+.section2{
+    max-width: 1200px;
+    margin: 80px auto;
+}
+.sec2-top h2{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.sec2-top2{
+    display: flex;
+    align-items: center;  
+    justify-content: space-between; 
+    gap: 30px;
+}
+.sec2-top2 p {
+    color: #555555;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+.sec2-btn{
+    background-color: #EAF7F1;
+    color: #24AB70;
+    font-weight: 400;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 40px;
+    padding: 15px 30px;
+}
+.cards{
+    margin-top: 30px;
+    display: flex;
+    gap: 120px;
+    
+}
+.card{
+    width: 32%;
+    border-radius: 20px;
+    background-color: #FAFAFA;
+    overflow: hidden;
+    
+}
+.card img{
+    width: 100%;
+    display: block;
+}
+.card-b{
+    padding: 24px;
+}
+.card-p{
+    color: #24AB70;
+    font-size: 14px;
+    margin: 0 0 10px 0;
+}
+.card-b h3{
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+    color: #222222;
+}
+.card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+.card-m{
+    color: #222222;
 }
