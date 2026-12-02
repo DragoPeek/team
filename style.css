@@ -373,3 +373,76 @@ body{
 .sec5-next {
   right: -20px;
 }
+/*----------ыус6---------*/
+.section6 {
+    max-width: 1200px;
+    margin: 80px auto;
+    position: relative;
+    border-radius: 20px;
+}
+
+.sec6-bg {
+    width: 100%;
+    height: 550px;
+    display: block;
+}
+
+.sec6-card {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+
+    width: 90%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px 50px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.sec6-text h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0 0 15px 0;
+}
+
+.sec6-text p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555555;
+    margin: 0;
+}
+
+.sec6-form {
+    background-color: #fafafa;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+    width: 430px;
+    justify-content: space-between;
+}
+
+.sec6-form input {
+    border: none;
+    font-size: 15px;
+    color: #333333;
+    width: 100%;
+}
+
+.sec6-btn {
+    background-color: #24ab70;
+    color: white;
+    border: none;
+    padding: 18px 36px;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+}
