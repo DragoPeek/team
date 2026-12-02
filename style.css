@@ -241,3 +241,54 @@ body{
   height: 46px;
   display: block;
 }
+/*-----------------sec4--------------*/
+.section4{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 20px;
+}
+.sec4-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 420px;
+  border-radius: 12px;
+}
+.sec4-left, .sec4-img{
+    width: 100%;
+    height: 100%;
+}
+.sec4-right {
+  background-color: #f3faf7;
+  padding: 48px 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.sec4-h2 {
+  margin: 0 0 20px;
+  font-size: 38px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: black;
+}
+
+.sec4-p {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #555555;
+  max-width: 440px;
+}
+
+.sec4-btn {
+  padding: 13px 28px;
+  background-color: #24AB70;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
